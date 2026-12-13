@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">Портняжка</string>
+
+    <!-- Navigation -->
+    <string name="nav_yield">Выход</string>
+    <string name="nav_design">Дизайн</string>
+    <string name="nav_colors">Цвет</string>
+
+    <!-- Page 1: Fabric Yield -->
+    <string name="screen_title_yield">Выход ткани</string>
+    <string name="screen_subtitle_yield">Расчёт метража в 1 кг по ширине и граммажу</string>
+    <string name="banner_content_desc">Иллюстрация рулонов ткани и портновской ленты</string>
+    <string name="section_parameters">Параметры рулона</string>
+    <string name="label_width_meters">Ширина рулона (м)</string>
+    <string name="hint_width_meters">Например, 1,8</string>
+    <string name="label_gsm">Граммаж / плотность (г/м²)</string>
+    <string name="hint_gsm">Например, 240</string>
+    <string name="error_width_invalid">Введите ширину больше 0 (например, 1,8)</string>
+    <string name="error_gsm_invalid">Введите граммаж больше 0 (например, 240)</string>
+    <string name="action_clear">Очистить</string>
+    <string name="action_reset">Сбросить</string>
+    <string name="action_save_calc">Сохранить в журнал</string>
+    <string name="action_copy_result">Копировать результат</string>
+    <string name="copied_snackbar">Результат скопирован</string>
+    <string name="saved_snackbar">Расчёт сохранён в журнал</string>
+    <string name="result_title_yield">Выход ткани</string>
+    <string name="result_unit_meters_per_kg">м / кг</string>
+    <string name="result_subtitle_meters_in_kg">метров в 1 килограмме</string>
+    <string name="result_label_weight_per_meter">Вес 1 погонного метра</string>
+    <string name="result_unit_kg_per_m">кг / м</string>
+    <string name="result_label_grams_per_meter">в граммах</string>
+    <string name="result_unit_g_per_m">г / м</string>
+    <string name="result_empty_prompt">Укажите ширину рулона и граммаж ткани, чтобы узнать выход в метрах на килограмм</string>
+    <string name="formula_title">Математический расчёт</string>
+    <string name="quick_width_label">Частая ширина:</string>
+    <string name="quick_gsm_label">Частый граммаж:</string>
+    <string name="history_title">Журнал замеров</string>
+    <string name="history_clear_all">Очистить</string>
+    <string name="history_empty">Сохранённые расчёты появятся здесь для быстрого сравнения рулонов</string>
+    <string name="action_delete_item">Удалить запись</string>
+
+    <!-- Page 2: Knitwear Design -->
+    <string name="design_title">Дизайн трикотажа</string>
+    <string name="design_subtitle">Генерация принта и цветоделение по Pantone</string>
+    <string name="design_params_title">Параметры узора</string>
+    <string name="label_design_theme">Тема дизайна</string>
+    <string name="hint_design_theme">Например: Геометрические треугольники на белом фоне</string>
+    <string name="error_theme_required">Укажите тему будущего дизайна</string>
+    <string name="label_design_dimensions">Примерные размеры</string>
+    <string name="hint_design_dimensions">Например: Раппорт 15×15 см, ширина полотна 180 см</string>
+    <string name="label_design_layout">Расположение деталей</string>
+    <string name="hint_design_layout">Например: Крупные треугольники по диагонали, мелкие акценты в шахматном порядке</string>
+    <string name="action_generate_design">Создать дизайн</string>
+    <string name="design_stage_image">Генерируем дизайн трикотажа (30–60 сек)…</string>
+    <string name="design_stage_pantone">Выполняем разделение цветов по Pantone…</string>
+    <string name="design_empty_title">Эскиз трикотажного полотна</string>
+    <string name="design_empty_hint">Опишите тему, размеры и расположение деталей — приложение создаст узор и разделит цвета по палитре Pantone TCX</string>
+    <string name="design_result_image_desc">Сгенерированный дизайн трикотажа</string>
+    <string name="design_pantone_section">Разделение цветов по Pantone</string>
+    <string name="action_copy_palette">Копировать палитру</string>
+    <string name="palette_copied_snackbar">Палитра Pantone скопирована</string>
+    <string name="pantone_copied_snackbar">Цвет Pantone скопирован</string>
+    <string name="action_retry">Повторить</string>
+    <string name="action_close">Закрыть</string>
+
+    <!-- Page 3: Pantone Color Finder -->
+    <string name="color_finder_title">Поиск цвета Pantone</string>
+    <string name="color_finder_subtitle">Определение фона и оттенков узора по фото</string>
+    <string name="action_take_photo">Включить камеру</string>
+    <string name="action_pick_photo">Загрузить фото</string>
+    <string name="action_reanalyze">Повторить анализ</string>
+    <string name="color_finder_empty_title">Анализ цвета в дизайне</string>
+    <string name="color_finder_empty_hint">Сфотографируйте ткань или загрузите изображение — мы определим цвет фона и точные номера Pantone для каждого элемента узора</string>
+    <string name="color_finder_loading">Анализируем фотографию и подбираем цвета Pantone…</string>
+    <string name="color_finder_photo_desc">Выбранная фотография дизайна</string>
+    <string name="color_finder_summary_label">Описание композиции</string>
+    <string name="color_finder_background_label">Фон дизайна</string>
+    <string name="color_finder_elements_label">Цвета элементов по Pantone</string>
+    <string name="camera_permission_denied">Для съёмки нужен доступ к камере. Вы можете разрешить его или загрузить фото из галереи.</string>
+</resources>
